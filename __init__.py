@@ -1,0 +1,1 @@
+self.plc_trigger_received.connect(self._on_trigger_received)

@@ -1,0 +1,20 @@
+{
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false,
+  "reportUndefinedVariable": false,
+  "reportAttributeAccessIssue": false,
+  "reportPossiblyUnbound": false,
+  "reportPossiblyUnboundVariable": false,
+  "reportOptionalMemberAccess": false,
+  "reportOptionalSubscript": false,
+  "reportOptionalCall": false,
+  "reportGeneralTypeIssues": false,
+  "reportArgumentType": false,
+  "reportCallIssue": false,
+  "reportReturnType": false,
+  "reportIndexIssue": false,
+  "reportOperatorIssue": false,
+  "reportAssignmentType": false,
+  "reportIncompatibleMethodOverride": false,
+  "reportIncompatibleVariableOverride": false
+}
