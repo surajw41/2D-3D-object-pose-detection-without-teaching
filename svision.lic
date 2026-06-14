@@ -1,0 +1,16 @@
+{
+  "customer": "wp",
+  "machine": "2579-8563-B687-60E9",
+  "type": "annual",
+  "issued": "2026-06-13",
+  "expires": "2027-06-13",
+  "features": [
+    "detection",
+    "robot",
+    "plc",
+    "3dview",
+    "handeye",
+    "cameracal"
+  ],
+  "sig": "bad119e8a5db0896aecb119b17c8632153d9dc2507ff176180614177d66ffb85"
+}

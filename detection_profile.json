@@ -1,0 +1,11 @@
+{
+  "min_area_px": 500,
+  "max_area_px": 0,
+  "max_objects": 1,
+  "clahe_clip": 4.0,
+  "blur_k": 7,
+  "morph_k": 9,
+  "morph_close": 10,
+  "morph_open": 1,
+  "invert_thresh": false
+}
